@@ -3,82 +3,187 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ShadowSlot Studios</title>
-<meta name="description" content="ShadowSlot Studios is a UK slot studio making polished, feature-rich slot games, built in days on our own framework.">
-<meta property="og:title" content="ShadowSlot Studios">
-<meta property="og:description" content="Polished slot games, built fast. See Core Sentinels and Glowcap Grotto in play.">
+<title>ShadowSlot Studios | Slot game studio</title>
+<meta name="description" content="ShadowSlot Studios is an independent UK slot game studio. Feature-rich slots with simulated maths, phone-first play and 17 languages as standard.">
+<meta property="og:title" content="ShadowSlot Studios | Slot game studio">
+<meta property="og:description" content="Feature-rich slot games, built fast. See Core Sentinels and Glowcap Grotto in play.">
 <meta property="og:image" content="https://shadowslotstudios.github.io/assets/og.jpg">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#17142B">
 <link rel="icon" type="image/png" href="assets/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Organization", "name": "ShadowSlot Studios", "url": "https://shadowslotstudios.github.io/", "logo": "https://shadowslotstudios.github.io/assets/mark.png", "email": "shadowslot.studios@gmail.com", "description": "Independent UK slot game studio."}
+</script>
 <style>
-/* VOICE: a confident small studio talking to other studios; plain words, real numbers.
-   IDEA: a games lobby at night: dark cabinet, gold trim, each game a lit tile you watch play.
-   PICTURE: the two gameplay clips, large, as the page's centrepieces.
+/* VOICE: a confident small studio talking to operators, publishers and other studios; plain words, real numbers.
+   IDEA: a games lobby at night: dark cabinet, gold trim, each game's own key art and gameplay up front.
+   PICTURE: key art made from each game's own art (hero), the gameplay clips (game sections).
    COLOUR and TYPE: the studio's night purple, moon gold and lavender; Space Grotesk headings, Inter text.
-   LAYOUT: header, a short hero, a game per band (clip beside its facts), what we build, contact. */
+   LAYOUT: header, hero with the key art, a stats band, a section per game (clip, spec sheet, features),
+   more in production, studio, services and process, contact, footer with the 18+ and safer-gambling lines. */
 :root {
-  --night: #17142B; --night-2: #211C3B; --night-3: #2C2552; --cream: #F6F1E4; --soft: #CFC8E6;
-  --gold: #F2B94B; --lavender: #A895EC; --line: #3A3266;
+  --night: #17142B; --night-2: #1E1937; --night-3: #2A2350; --night-4: #362D66; --cream: #F6F1E4; --soft: #CFC8E6;
+  --muted: #A69EC4; --gold: #F2B94B; --gold-2: #FFD27A; --lavender: #A895EC; --line: #352E5E;
   --display: 'Space Grotesk', 'Segoe UI', Arial, sans-serif; --body: 'Inter', 'Segoe UI', Arial, sans-serif;
+  --radius: 16px; --shadow: 0 24px 60px rgba(5, 3, 15, 0.55);
   color-scheme: dark;
 }
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 body { margin: 0; background: var(--night); color: var(--cream); font: 17px/1.6 var(--body); overflow-x: clip; }
+img { max-width: 100%; }
 a { color: var(--gold); }
-a:focus-visible, .btn:focus-visible { outline: 3px solid var(--lavender); outline-offset: 3px; }
-.wrap { max-width: 1180px; margin: 0 auto; padding-inline: max(20px, 4vw); }
-header { position: sticky; top: 0; z-index: 10; background: rgba(23, 20, 43, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; }
-.brand img { height: 40px; width: auto; display: block; image-rendering: pixelated; }
-nav { display: flex; gap: 22px; flex-wrap: wrap; }
-nav a { color: var(--soft); text-decoration: none; font-weight: 600; font-size: 15px; }
-nav a:hover { color: var(--cream); }
-h1, h2, h3 { font-family: var(--display); font-weight: 700; margin: 0; text-wrap: balance; }
-h1 { font-size: clamp(36px, 6vw, 60px); line-height: 1.05; }
-h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.1; }
-h3 { font-size: 20px; line-height: 1.25; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--lavender); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-inline: max(20px, 4vw); }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(38px, 5vw, 58px); line-height: 1.05; }
+h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.08; }
+h3 { font-size: 19px; line-height: 1.3; }
 p { margin: 0; }
-.hero { padding-block: clamp(48px, 8vw, 96px) clamp(36px, 6vw, 64px); }
-.hero-in { display: grid; gap: 22px; max-width: 760px; }
-.lead { font-size: clamp(18px, 2.2vw, 21px); color: var(--soft); max-width: 62ch; }
-.cta { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px; }
-.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; font-weight: 600; text-decoration: none; }
-.btn.gold { background: var(--gold); color: var(--night); }
-.btn.ghost { border: 2px solid var(--line); color: var(--cream); }
+.eyebrow { font: 600 13px/1.2 var(--body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+.lead { font-size: clamp(18px, 2vw, 20px); color: var(--soft); max-width: 60ch; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 24px; border-radius: 12px; font-weight: 600; font-size: 16px; text-decoration: none; transition: transform 0.15s, background 0.15s, border-color 0.15s; }
+.btn.gold { background: linear-gradient(180deg, var(--gold-2), var(--gold)); color: #241A05; box-shadow: 0 8px 24px rgba(242, 185, 75, 0.25); }
+.btn.gold:hover { transform: translateY(-1px); }
+.btn.ghost { border: 1.5px solid var(--night-4); color: var(--cream); background: rgba(255, 255, 255, 0.02); }
 .btn.ghost:hover { border-color: var(--lavender); }
-.game { padding-block: clamp(36px, 6vw, 64px); border-top: 1px solid var(--line); }
-.game-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: center; }
-.game:nth-of-type(even) .game-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); }
-.game:nth-of-type(even) .clip { order: 2; }
-.clip { border-radius: 14px; overflow: hidden; border: 2px solid var(--gold); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45); background: #000; }
+.btn.small { min-height: 40px; padding: 0 16px; font-size: 15px; border-radius: 10px; }
+
+/* header */
+header { position: sticky; top: 0; z-index: 10; background: rgba(23, 20, 43, 0.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; gap: 28px; height: 72px; }
+.brand { margin-right: auto; }
+.brand img { height: 40px; width: auto; display: block; image-rendering: pixelated; }
+nav { display: flex; gap: 26px; }
+nav a { color: var(--soft); text-decoration: none; font-weight: 500; font-size: 15px; }
+nav a:hover { color: var(--cream); }
+
+/* hero */
+.hero { position: relative; isolation: isolate; overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background:
+  radial-gradient(ellipse 60% 70% at 78% 40%, rgba(168, 149, 236, 0.20), transparent 70%),
+  radial-gradient(ellipse 40% 50% at 15% 85%, rgba(242, 185, 75, 0.10), transparent 70%),
+  linear-gradient(180deg, #120F24, var(--night)); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; padding-block: clamp(48px, 8vw, 104px) clamp(56px, 8vw, 104px); }
+.hero-copy { display: grid; gap: 22px; justify-items: start; }
+.cta { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px; }
+.fan { position: relative; aspect-ratio: 16 / 12.4; }
+.fan a { position: absolute; width: 84%; border-radius: var(--radius); overflow: hidden; border: 2px solid rgba(242, 185, 75, 0.85); box-shadow: var(--shadow); transition: transform 0.25s; display: block; }
+.fan a img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.fan .back { top: 0; right: 0; transform: rotate(2.5deg); }
+.fan .front { bottom: 0; left: 0; transform: rotate(-2.5deg); }
+.fan a:hover { transform: rotate(0deg) translateY(-4px); z-index: 2; }
+.fan .label { position: absolute; left: 12px; bottom: 12px; background: rgba(23, 20, 43, 0.85); color: var(--cream); font: 600 13px/1 var(--body); padding: 8px 12px; border-radius: 999px; }
+
+/* stats band */
+.stats { border-block: 1px solid var(--line); background: var(--night-2); }
+.stats ul { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stats li { padding: 26px 20px; display: grid; gap: 4px; border-left: 1px solid var(--line); }
+.stats li:first-child { border-left: 0; padding-left: 0; }
+.stats .num { font: 700 clamp(26px, 3vw, 34px)/1 var(--display); color: var(--gold); }
+.stats .what { color: var(--soft); font-size: 15px; }
+
+/* sections */
+section.block { padding-block: clamp(64px, 9vw, 112px); }
+#contact { padding-top: clamp(8px, 2vw, 24px); }
+.head { display: grid; gap: 14px; margin-bottom: clamp(32px, 5vw, 48px); }
+
+/* games */
+.game + .game { margin-top: clamp(64px, 9vw, 104px); }
+.game-top { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: center; }
+.clip { border-radius: var(--radius); overflow: hidden; border: 2px solid rgba(242, 185, 75, 0.85); box-shadow: var(--shadow); background: #000; }
 .clip img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
-.info { display: grid; gap: 16px; }
-.tag { color: var(--lavender); font-weight: 600; font-size: 15px; }
-.facts { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
-.facts li { background: var(--night-3); border-radius: 999px; padding: 5px 13px; font-size: 14px; font-weight: 600; white-space: nowrap; }
-.features { margin: 0; padding-left: 20px; color: var(--soft); display: grid; gap: 6px; }
-.build { padding-block: clamp(48px, 7vw, 80px); border-top: 1px solid var(--line); display: grid; gap: 28px; }
-.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.card { background: var(--night-2); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: grid; gap: 8px; align-content: start; }
-.card p { color: var(--soft); font-size: 15.5px; }
-.card .big { font-family: var(--display); font-size: 30px; font-weight: 700; color: var(--gold); line-height: 1; }
-.contact { padding-block: clamp(48px, 7vw, 80px); border-top: 1px solid var(--line); display: grid; gap: 16px; justify-items: start; }
-.mail { font-family: var(--display); font-size: clamp(22px, 3.4vw, 32px); font-weight: 700; color: var(--gold); text-decoration: none; word-break: break-word; }
+.caption { color: var(--muted); font-size: 14px; margin-top: 12px; }
+.summary { display: grid; gap: 16px; }
+.game-title { font-size: clamp(26px, 3vw, 34px); }
+.genre { color: var(--lavender); font-weight: 600; font-size: 15px; }
+.specs { margin: 6px 0 0; background: var(--night-2); border: 1px solid var(--line); border-radius: 14px; padding: 6px 18px; }
+.specs div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.specs div:first-child { border-top: 0; }
+.specs dt { color: var(--muted); }
+.specs dd { margin: 0; font-weight: 600; text-align: right; }
+.features { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.features li { background: var(--night-2); border: 1px solid var(--line); border-radius: 14px; padding: 20px; display: grid; gap: 8px; align-content: start; }
+.features li p { color: var(--soft); font-size: 15px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; margin-right: 8px; vertical-align: 1px; }
+.more { margin-top: clamp(64px, 9vw, 104px); border: 1px dashed var(--night-4); border-radius: var(--radius); padding: clamp(24px, 4vw, 40px); display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; background: linear-gradient(135deg, rgba(168, 149, 236, 0.08), transparent 60%); }
+.more div { display: grid; gap: 8px; max-width: 64ch; }
+.more p { color: var(--soft); }
+
+/* studio */
+.alt { background: var(--night-2); border-block: 1px solid var(--line); }
+.studio-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
+.studio-copy { display: grid; gap: 18px; }
+.studio-copy p { color: var(--soft); }
+.pillars { display: grid; gap: 16px; }
+.pillar { background: var(--night); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 16px; }
+.pillar .num { grid-row: span 2; font: 700 28px/1.1 var(--display); color: var(--gold); min-width: 3.2ch; }
+.pillar p { color: var(--soft); font-size: 15.5px; }
+
+/* services */
+.services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.service { border: 1px solid var(--line); border-radius: 14px; padding: 24px; display: grid; gap: 10px; align-content: start; background: var(--night-2); }
+.service p { color: var(--soft); font-size: 15.5px; }
+.service .icon { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: var(--night-3); color: var(--gold); font: 700 18px/1 var(--display); }
+.steps { list-style: none; padding: 0; margin: clamp(40px, 6vw, 64px) 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; counter-reset: step; }
+.steps li { counter-increment: step; padding: 22px 22px 0 0; border-top: 2px solid var(--night-4); display: grid; gap: 6px; align-content: start; position: relative; }
+.steps li::before { content: counter(step, decimal-leading-zero); font: 700 14px/1 var(--display); color: var(--gold); letter-spacing: 0.08em; }
+.steps li::after { content: ''; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
+.steps p { color: var(--soft); font-size: 15px; }
+.terms { margin-top: 28px; color: var(--soft); }
+
+/* contact */
+.contact-card { border-radius: 22px; padding: clamp(32px, 6vw, 64px); background:
+  radial-gradient(ellipse 70% 90% at 100% 0%, rgba(242, 185, 75, 0.16), transparent 60%),
+  radial-gradient(ellipse 60% 80% at 0% 100%, rgba(168, 149, 236, 0.18), transparent 60%), var(--night-2);
+  border: 1px solid var(--night-4); display: grid; gap: 18px; justify-items: start; }
+.mail { font: 700 clamp(17px, 4.5vw, 34px)/1.2 var(--display); color: var(--gold); text-decoration: none; overflow-wrap: anywhere; }
 .mail:hover { text-decoration: underline; }
-footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--soft); font-size: 14px; }
-.foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-@media (max-width: 860px) {
-  .game-grid, .game:nth-of-type(even) .game-grid { grid-template-columns: minmax(0, 1fr); }
-  .game:nth-of-type(even) .clip { order: 0; }
-  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.who { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.who li { background: var(--night-3); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 600; color: var(--soft); }
+
+/* footer */
+footer { border-top: 1px solid var(--line); padding-block: 48px 32px; color: var(--muted); font-size: 14px; background: #120F24; }
+.foot-top { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)); gap: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+.foot-brand { display: grid; gap: 14px; align-content: start; }
+.foot-brand img { height: 36px; width: auto; image-rendering: pixelated; }
+.foot-col { display: grid; gap: 10px; align-content: start; }
+.foot-col h3 { font: 600 13px/1.2 var(--body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--soft); margin-bottom: 4px; }
+.foot-col a { color: var(--muted); text-decoration: none; }
+.foot-col a:hover { color: var(--cream); }
+.foot-legal { display: flex; justify-content: space-between; align-items: center; gap: 16px 32px; flex-wrap: wrap; padding-top: 24px; }
+.rg { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.age { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--muted); color: var(--soft); font: 700 13px/1 var(--display); flex: none; }
+.rg a { color: var(--soft); }
+
+@media (max-width: 960px) {
+  .hero-grid, .game-top, .studio-grid { grid-template-columns: minmax(0, 1fr); }
+  .fan { max-width: 620px; width: 100%; justify-self: center; }
+  .features, .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats li:nth-child(3) { border-left: 0; padding-left: 0; }
+  .stats li:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; }
+  .foot-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .foot-brand { grid-column: 1 / -1; }
 }
-@media (max-width: 520px) {
+@media (max-width: 760px) {
   nav { display: none; }
-  .cards { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .features, .services, .steps { grid-template-columns: minmax(0, 1fr); }
+  .stats li { padding: 20px 12px; }
+  .stats li:nth-child(odd) { padding-left: 0; }
+  .specs div { font-size: 14.5px; }
+  .bar .btn { display: none; }
+  .contact-card { padding: 32px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .fan a { transition: none; }
 }
 </style>
 </head>
@@ -86,88 +191,200 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--so
 <header>
 <div class="wrap bar">
 <a class="brand" href="#top" aria-label="ShadowSlot Studios, back to the top"><img src="assets/logo.png" alt="ShadowSlot Studios" width="129" height="40"></a>
-<nav aria-label="Sections"><a href="#games">Games</a><a href="#build">What we build</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Sections"><a href="#games">Games</a><a href="#studio">Studio</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<a class="btn gold small" href="#contact">Work with us</a>
 </div>
 </header>
 
 <main id="top">
-<section class="wrap hero">
-<div class="hero-in">
-<h1>Polished slot games, built fast</h1>
-<p class="lead">ShadowSlot Studios is a UK slot studio. Four years inside two of the leading iGaming studios, our own game framework and a process that takes a game from idea to finished in days.</p>
-<div class="cta"><a class="btn gold" href="#games">See the games in play</a><a class="btn ghost" href="#contact">Work with us</a></div>
+<section class="hero" aria-labelledby="hero-title">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Independent slot game studio · UK</p>
+<h1 id="hero-title">Slot games with features players remember</h1>
+<p class="lead">ShadowSlot Studios makes feature-rich online slots: original mechanics, maths simulated and tuned like a major studio's, and polish on every screen, from the phone up.</p>
+<div class="cta"><a class="btn gold" href="#games">See our games</a><a class="btn ghost" href="#contact">Partner with us</a></div>
+</div>
+<div class="fan">
+<a class="back" href="#core-sentinels" aria-label="Core Sentinels, see it in play"><img src="assets/core-sentinels-key-800.jpg" srcset="assets/core-sentinels-key-800.jpg 800w, assets/core-sentinels-key.jpg 1600w" sizes="(max-width: 960px) 84vw, 520px" width="800" height="450" alt="Core Sentinels key art: the logo beside the purple, gold and blue robots at a night-time robot works"><span class="label">Core Sentinels</span></a>
+<a class="front" href="#glowcap-grotto" aria-label="Glowcap Grotto, see it in play"><img src="assets/glowcap-grotto-key-800.jpg" srcset="assets/glowcap-grotto-key-800.jpg 800w, assets/glowcap-grotto-key.jpg 1600w" sizes="(max-width: 960px) 84vw, 520px" width="800" height="450" alt="Glowcap Grotto key art: the hanging wooden sign logo and Puffcap, a pink-capped mushroom creature, in a golden crystal cave"><span class="label">Glowcap Grotto</span></a>
+</div>
 </div>
 </section>
 
-<div id="games">
-<section class="game" aria-labelledby="cs-title">
-<div class="wrap game-grid">
+<section class="stats" aria-label="The studio in numbers">
+<ul class="wrap">
+<li><span class="num">25,000×</span><span class="what">Max wins in our latest games</span></li>
+<li><span class="num">96.5%</span><span class="what">RTP, with variants on request</span></li>
+<li><span class="num">17</span><span class="what">Languages in every game</span></li>
+<li><span class="num">4 years</span><span class="what">Inside leading iGaming studios</span></li>
+</ul>
+</section>
+
+<section class="block" id="games" aria-labelledby="games-title">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Our games</p>
+<h2 id="games-title">Built around one big idea each</h2>
+<p class="lead">Every game has a feature you can explain in a sentence and watch build up on screen. Both are in development; the figures come from our maths simulations.</p>
+</div>
+
+<article class="game" id="core-sentinels" aria-labelledby="cs-title">
+<div class="game-top">
+<div>
 <div class="clip">
 <picture>
 <source srcset="assets/core-sentinels-poster.jpg" media="(prefers-reduced-motion: reduce)">
-<img src="assets/core-sentinels.webp" width="960" height="540" alt="Core Sentinels in play: a purple core lands, its robot drops into reel 5 and projects a hologram twin onto reel 1, the reels respin; then a gold core lands and its robot fires a laser that turns row 2 wild">
+<img src="assets/core-sentinels.webp" width="960" height="540" loading="lazy" alt="Core Sentinels in play: a purple core lands, its robot drops into reel 5 and projects a hologram twin onto reel 1, the reels respin; then a gold core lands and its robot fires a laser that turns row 2 wild">
 </picture>
 </div>
-<div class="info">
-<p class="tag">Robots, cores and respins</p>
-<h2 id="cs-title">Core Sentinels</h2>
-<p>Five robots stand guard above the reels. Land a core and its robot drops in, turning the reel wild for a respin. Each core colour has its own power.</p>
+<p class="caption">In play: a purple core's hologram twin, a respin, then a gold core's laser.</p>
+</div>
+<div class="summary">
+<p class="genre">Robots, cores and respins</p>
+<h3 class="game-title" id="cs-title">Core Sentinels</h3>
+<p>Five robots stand guard above the reels. Land a core and its robot drops in, turning its reel wild for a respin. Each core colour has its own power.</p>
+<dl class="specs">
+<div><dt>Grid</dt><dd>5×4, 20 lines</dd></div>
+<div><dt>RTP</dt><dd>96.5%</dd></div>
+<div><dt>Max win</dt><dd>25,000×</dd></div>
+<div><dt>Hit rate</dt><dd>1 in 3.2 spins</dd></div>
+<div><dt>Free spins</dt><dd>1 in 271 spins</dd></div>
+<div><dt>Bonus buys</dt><dd>Two</dd></div>
+<div><dt>Languages</dt><dd>17</dd></div>
+</dl>
+</div>
+</div>
 <ul class="features">
-<li>Blue: a wild reel, held for the respin</li>
-<li>Purple: a hologram twin turns a second reel wild</li>
-<li>Gold: a laser turns a whole row wild and boosts every other robot</li>
+<li><h3><span class="dot" style="background:#5AA9F5"></span>Blue core</h3><p>The robot's reel turns wild and holds for the respin.</p></li>
+<li><h3><span class="dot" style="background:#B06BF0"></span>Purple core</h3><p>A hologram twin turns a second reel wild.</p></li>
+<li><h3><span class="dot" style="background:#F2B94B"></span>Gold core</h3><p>A laser turns the core's whole row wild and boosts every other robot.</p></li>
+<li><h3>Free spins</h3><p>Robots stay on for extra spins, and every new core tops up their lives and raises their multiplier, with no cap.</p></li>
 </ul>
-<ul class="facts" aria-label="Game facts"><li>5×4, 20 lines</li><li>96.5% RTP</li><li>Max win 25,000×</li><li>Bonus buy</li><li>17 languages</li></ul>
-</div>
-</div>
-</section>
+</article>
 
-<section class="game" aria-labelledby="gg-title">
-<div class="wrap game-grid">
+<article class="game" id="glowcap-grotto" aria-labelledby="gg-title">
+<div class="game-top">
+<div>
 <div class="clip">
 <picture>
 <source srcset="assets/glowcap-grotto-poster.jpg" media="(prefers-reduced-motion: reduce)">
 <img src="assets/glowcap-grotto.webp" width="800" height="450" loading="lazy" alt="Glowcap Grotto in play: Puffcap's spore bomb sets off six clusters at once; scatters award 10 free spins in a glowing blue cave, where glow spots stay; a super scatter opens the super bonus in a golden cave, where Puffcap's opening shots leave ×2 and ×4 spots; it ends on a SUPER WIN">
 </picture>
 </div>
-<div class="info">
-<p class="tag">Cluster pays in a glowing cave</p>
-<h2 id="gg-title">Glowcap Grotto</h2>
+<p class="caption">In play: Puffcap's spore bomb, free spins, then the super bonus.</p>
+</div>
+<div class="summary">
+<p class="genre">Cluster pays in a glowing cave</p>
+<h3 class="game-title" id="gg-title">Glowcap Grotto</h3>
 <p>A bioluminescent mushroom cave with cluster pays and tumbles. Every win leaves glow spots behind, and they double with each tumble, all the way to ×128.</p>
+<dl class="specs">
+<div><dt>Grid</dt><dd>7×7, cluster pays, tumbles</dd></div>
+<div><dt>RTP</dt><dd>96.5%</dd></div>
+<div><dt>Volatility</dt><dd>High</dd></div>
+<div><dt>Max win</dt><dd>25,000×</dd></div>
+<div><dt>Hit rate</dt><dd>1 in 2 spins</dd></div>
+<div><dt>Bonus buys</dt><dd>Free spins, super bonus</dd></div>
+<div><dt>Languages</dt><dd>17</dd></div>
+</dl>
+</div>
+</div>
 <ul class="features">
-<li>Glow spots that multiply the clusters landing on them</li>
-<li>Puffcap, the cave's spore creature, can fire at random after a spin that doesn't win: a spore bomb that splatters wilds across the grid, or a volley of wilds that each land with a ×2 spot</li>
-<li>In free spins, the glow spots stay and Puffcap can fire after every spin</li>
-<li>A super scatter in the trigger opens the super bonus: Puffcap fires first, leaving ×2 and ×4 spots that stay all bonus</li>
+<li><h3>Glow spots</h3><p>Clusters that land on them are multiplied, up to ×128.</p></li>
+<li><h3>Puffcap</h3><p>After a spin that doesn't win, the cave's spore creature can fire: a spore bomb of wilds, or a volley of wilds that each land with a ×2 spot.</p></li>
+<li><h3>Free spins</h3><p>The glow spots stay for the whole bonus, and Puffcap can fire after every spin.</p></li>
+<li><h3>Super bonus</h3><p>A super scatter in the trigger: Puffcap fires first, leaving ×2 and ×4 spots that stay all bonus.</p></li>
 </ul>
-<ul class="facts" aria-label="Game facts"><li>7×7 cluster pays</li><li>Tumbles</li><li>96.5% RTP</li><li>Max win 25,000×</li><li>Two bonus buys</li><li>17 languages</li></ul>
+</article>
+
+<div class="more">
+<div>
+<h3>More games in production</h3>
+<p>Four more titles are on the way, each built around a feature of its own.</p>
+</div>
+<a class="btn ghost" href="#contact">Ask for a preview</a>
 </div>
 </div>
 </section>
-</div>
 
-<section class="wrap build" id="build" aria-labelledby="build-title">
-<h2 id="build-title">What we build</h2>
-<p class="lead">Complete games, or any part of one: prototypes, feature builds, maths, polish or extra releases for an existing title. On a fee per game or as co-development, whichever suits you.</p>
-<div class="cards">
-<div class="card"><p class="big">Days</p><h3>From idea to finished game</h3><p>Our framework already covers a wide range of mechanics, and it gets better with every game.</p></div>
-<div class="card"><p class="big">Millions</p><h3>Of simulated spins</h3><p>Every game's maths is simulated and tuned like a studio title, with clear RTP, hit rates and win ranges.</p></div>
-<div class="card"><p class="big">17</p><h3>Languages</h3><p>Every word a player sees, the rules pages included, translated as standard.</p></div>
-<div class="card"><p class="big">4 years</p><h3>In leading studios</h3><p>Design, polish and testing learnt from the producers and designers who make hits.</p></div>
+<section class="block alt" id="studio" aria-labelledby="studio-title">
+<div class="wrap studio-grid">
+<div class="studio-copy">
+<p class="eyebrow">The studio</p>
+<h2 id="studio-title">Built by people who make slots for a living</h2>
+<p>ShadowSlot Studios was founded by a slot developer with four years inside two of the leading iGaming studios, working with the producers and designers behind their hits.</p>
+<p>We work on our own game framework. It already covers a wide range of mechanics, from lines and clusters to tumbles, sticky and expanding wilds, respins and collectors, and every game we make adds to it. That's what lets us go from an idea to a finished, polished game in days rather than months.</p>
+</div>
+<div class="pillars">
+<div class="pillar"><span class="num">01</span><h3>Maths first</h3><p>Every game is simulated over millions of rounds and tuned to its target RTP, hit rate, volatility and max win.</p></div>
+<div class="pillar"><span class="num">02</span><h3>Made for phones</h3><p>Layouts designed for phones held upright or sideways, then for desktop, and checked on every screen size.</p></div>
+<div class="pillar"><span class="num">03</span><h3>Every word translated</h3><p>17 languages as standard, the rules pages included.</p></div>
+</div>
 </div>
 </section>
 
-<section class="wrap contact" id="contact" aria-labelledby="contact-title">
-<h2 id="contact-title">Get in touch</h2>
-<p class="lead">Looking for a partner to build your next games, or want to see more of ours? Email us.</p>
+<section class="block" id="services" aria-labelledby="services-title">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">Services</p>
+<h2 id="services-title">A whole game, or any part of one</h2>
+<p class="lead">We make our own games and build for partners: complete games, prototypes, feature builds, maths, polish or extra releases for an existing title.</p>
+</div>
+<div class="services">
+<div class="service"><span class="icon" aria-hidden="true">◆</span><h3>Full game development</h3><p>Concept, maths, art direction, animation, sound and a finished game client, delivered ready to certify.</p></div>
+<div class="service"><span class="icon" aria-hidden="true">∑</span><h3>Game maths</h3><p>Paytables, reels, features and RTP variants, simulated and tuned to your targets, with a full report.</p></div>
+<div class="service"><span class="icon" aria-hidden="true">▶</span><h3>Client and animation</h3><p>TypeScript and Pixi.js game clients with Spine animation, big wins and bonus sequences.</p></div>
+<div class="service"><span class="icon" aria-hidden="true">✦</span><h3>Polish and localisation</h3><p>Win celebrations, anticipation, sound and 17-language builds for games that need a lift.</p></div>
+</div>
+<ol class="steps" aria-label="How we work">
+<li><h3>Concept</h3><p>The core feature, the theme and the targets, agreed with you up front.</p></li>
+<li><h3>Maths</h3><p>The feature simulated and balanced before any art is final.</p></li>
+<li><h3>Build</h3><p>The game playable early, with regular builds for you to try.</p></li>
+<li><h3>Polish and handover</h3><p>Animation, sound, translations and a build ready for certification.</p></li>
+</ol>
+<p class="terms">On a fee per game or as co-development, whichever suits you.</p>
+</div>
+</section>
+
+<section class="block" id="contact" aria-labelledby="contact-title">
+<div class="wrap">
+<div class="contact-card">
+<p class="eyebrow">Contact</p>
+<h2 id="contact-title">Let's make your next game</h2>
+<p class="lead">Looking for a partner to build your next titles, or want to see more of ours? Email us and we'll set up a call.</p>
+<ul class="who" aria-label="Who we work with"><li>Studios</li><li>Publishers</li><li>Operators</li><li>Aggregators</li></ul>
 <a class="mail" href="mailto:shadowslot.studios@gmail.com">shadowslot.studios@gmail.com</a>
+</div>
+</div>
 </section>
 </main>
 
 <footer>
-<div class="wrap foot">
-<p>© 2026 ShadowSlot Studios. Games shown are in development.</p>
-<p>For business enquiries only. 18+</p>
+<div class="wrap">
+<div class="foot-top">
+<div class="foot-brand">
+<img src="assets/logo.png" alt="ShadowSlot Studios" width="116" height="36">
+<p>An independent slot game studio in the UK.</p>
+</div>
+<div class="foot-col">
+<h3>Games</h3>
+<a href="#core-sentinels">Core Sentinels</a>
+<a href="#glowcap-grotto">Glowcap Grotto</a>
+</div>
+<div class="foot-col">
+<h3>Studio</h3>
+<a href="#studio">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+<div class="foot-legal">
+<div class="rg">
+<span class="age" aria-label="18 plus">18+</span>
+<p>This site is for business enquiries. Our games are in development and can't be played here.<br>Gambling should be fun. If it stops being fun, get help at <a href="https://www.begambleaware.org/" rel="noopener">BeGambleAware.org</a>.</p>
+</div>
+<p>© 2026 ShadowSlot Studios. All rights reserved.</p>
+</div>
 </div>
 </footer>
 </body>
